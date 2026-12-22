@@ -10,7 +10,7 @@
 
 Windows only.
 
-1. Clone https://github.com/<myuser>/playwright-webkit-select-popup-repro
+1. Clone https://github.com/DeepWorks-Studios/PlaywrightReproductionBugSelectPopup
 2. `dotnet build`
 3. `pwsh bin/Debug/net9.0/playwright.ps1 install webkit`
 4. `dotnet run --no-build`
